@@ -1,4 +1,32 @@
 { "commands": [
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1017"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_BOOST_ACT_RAW", "path": "Engine", "fmt": {"len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental BOOST ACT RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "2564"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_BOOST_CMD_RAW", "path": "Engine", "fmt": {"len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental BOOST CMD RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1D00"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_MAP_RAW", "path": "Engine", "fmt": {"len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental MAP RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1D01"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_MAP_CMD_RAW", "path": "Engine", "fmt": {"len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental MAP CMD RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "1328"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_OIL_T_ECM_RAW", "path": "Transmission", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Experimental OIL T ECM RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "1328"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_OIL_T_TCM_RAW", "path": "Transmission", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Experimental OIL T TCM RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2104"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_ATF_T_2104_RAW", "path": "Transmission", "fmt": {"len": 8, "max": 255, "unit": "scalar"}, "name": "Experimental ATF T 2104 RAW", "description": "Read-only raw diagnostic candidate; meaning and scaling not validated."}
+  ]},
 { "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
   "signals": [
     {"id": "911_EXPERIMENT_4010_RAW_10", "path": "Control", "fmt": {"bix": 80, "len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental DID 4010 raw word (offset 10)", "description": "Unverified candidate from Porsche 718 OBD-E. Raw unsigned word only; not a brake pressure measurement."},
