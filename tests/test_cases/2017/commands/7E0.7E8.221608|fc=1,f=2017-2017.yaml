@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221608|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_THROTTLE_ACT_1608_RAW: 42
+  response: |-
+    7E805621608002A
+- expected_values:
+    911_THROTTLE_ACT_1608_RAW: 11105
+  response: |-
+    7E8056216082B61

@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221109|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_RAD_OUTLET_TEMP_1109: 15.328125
+  response: |-
+    7E80562110907AA
+- expected_values:
+    911_RAD_OUTLET_TEMP_1109: 73.2890625
+  response: |-
+    7E80562110924A5

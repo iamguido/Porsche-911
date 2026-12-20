@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221305|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_FUEL_P_REQ_1305_RAW: 15075
+  response: |-
+    7E8056213053AE3
+- expected_values:
+    911_FUEL_P_REQ_1305_RAW: 46357
+  response: |-
+    7E805621305B515

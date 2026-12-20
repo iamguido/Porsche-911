@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.223111|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_TURBO_DIVERTER_3111_RAW: 0
+  response: |-
+    7E80462311100
+- expected_values:
+    911_TURBO_DIVERTER_3111_RAW: 1
+  response: |-
+    7E80462311101

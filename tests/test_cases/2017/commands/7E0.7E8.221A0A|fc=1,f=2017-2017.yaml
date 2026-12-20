@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221A0A|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_EGT_PRE_TURBO_1A0A: 214.6625
+  response: |-
+    7E805621A0A3CFA
+- expected_values:
+    911_EGT_PRE_TURBO_1A0A: 938.2875
+  response: |-
+    7E805621A0A976E

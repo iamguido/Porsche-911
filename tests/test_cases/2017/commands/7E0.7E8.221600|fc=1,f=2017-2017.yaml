@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221600|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_ACCEL_PEDAL_1600: 0
+  response: |-
+    7E8056216000000
+- expected_values:
+    911_ACCEL_PEDAL_1600: 81.539921
+  response: |-
+    7E8056216000343

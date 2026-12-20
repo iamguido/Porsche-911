@@ -1,0 +1,11 @@
+# Observed single-frame replies from one MY2017 vehicle; no session metadata.
+command_id: 7E0.7E8.221306|fc=1,f=2017-2017
+test_cases:
+- expected_values:
+    911_FUEL_P_ACT_1306_RAW: 20322
+  response: |-
+    7E8056213064F62
+- expected_values:
+    911_FUEL_P_ACT_1306_RAW: 46570
+  response: |-
+    7E805621306B5EA
