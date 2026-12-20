@@ -1,4 +1,9 @@
 { "commands": [
+{ "hdr": "7E0", "rax": "7E8", "fcm1": true, "dbg": true, "cmd": {"22": "4010"}, "freq": 5, "filter": { "from": 2016, "to": 2019 },
+  "signals": [
+    {"id": "911_EXPERIMENT_4010_RAW_10", "path": "Control", "fmt": {"bix": 80, "len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental DID 4010 raw word (offset 10)", "description": "Unverified candidate from Porsche 718 OBD-E. Raw unsigned word only; not a brake pressure measurement."},
+    {"id": "911_EXPERIMENT_4010_RAW_11", "path": "Control", "fmt": {"bix": 88, "len": 16, "max": 65535, "unit": "scalar"}, "name": "Experimental DID 4010 raw word (offset 11)", "description": "Alternate offset if the RaceChrono source used a custom response prefix. Not validated as brake pressure."}
+  ]},
 { "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A0"}, "freq": 5, "filter": { "from": 2015 }, "dbgfilter": { "to": 2015, "years": [2017, 2019, 2020, 2021, 2023, 2024], "from": 2027 },
   "signals": [
     {"id": "911_TID_RL", "path": "Tires", "fmt": {           "len": 32, "max": 100,                                        "unit": "scalar"  }, "name": "Rear left tire sensor id"},
