@@ -1953,6 +1953,15 @@
 { "hdr": "7E1", "rax": "7E9", "cmd": {"22": "F449"}, "freq": 0.25, "filter": { "from": 2012 }, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "911_ACCEL_PEDAL_POS", "path": "Movement", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Accelerator pedal position"}
-  ]}
+  ]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1600"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_ACCEL_PEDAL_1600","path":"Movement","fmt":{"len":16,"mul":0.0976526,"max":100,"unit":"percent"},"name":"Accelerator pedal position candidate"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1A02"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_WASTEGATE_ACT_1A02","path":"Engine","fmt":{"len":16,"mul":0.0015259,"max":100,"unit":"percent"},"name":"Wastegate actuation candidate"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1A0A"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_EGT_PRE_TURBO_1A0A","path":"Engine","fmt":{"len":16,"div":32,"add":-273.15,"min":-273.15,"max":1774.81875,"unit":"celsius"},"name":"Pre-turbo exhaust gas temperature candidate"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1109"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_RAD_OUTLET_TEMP_1109","path":"Engine","fmt":{"len":16,"div":128,"max":511.9921875,"unit":"celsius"},"name":"Radiator outlet temperature candidate"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"3111"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_TURBO_DIVERTER_3111_RAW","path":"Engine","fmt":{"len":8,"max":255,"unit":"scalar"},"name":"Turbo diverter activation candidate (raw)"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1601"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_THROTTLE_REQ_1601_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"Throttle target candidate (raw)"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1608"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_THROTTLE_ACT_1608_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"Throttle actual candidate (raw)"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1305"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_FUEL_P_REQ_1305_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"Fuel pressure target candidate (raw)"}]},
+{"hdr":"7E0","rax":"7E8","fcm1":true,"dbg":true,"cmd":{"22":"1306"},"freq":5,"filter":{"from":2017,"to":2017},"signals":[{"id":"911_FUEL_P_ACT_1306_RAW","path":"Engine","fmt":{"len":16,"max":65535,"unit":"scalar"},"name":"Fuel pressure actual candidate (raw)"}]}
 ]
 }
